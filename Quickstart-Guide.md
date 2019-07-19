@@ -18,7 +18,7 @@ Both have a potential to return errors, if there are no errors they return a `*T
 const std = @import("std");
 
 pub fn main() !void {
-    var table = try parseFile(std.heap.c_allocator, 
+    var table = try parseContents(std.heap.c_allocator, 
       \\ [foo]
       \\ bar="foobar"
       \\
@@ -53,7 +53,7 @@ There are plans for a function that lets you easily specify the path as a string
 const std = @import("std");
 
 pub fn main() !void {
-    var table = try parseFile(std.heap.c_allocator, 
+    var table = try parseContents(std.heap.c_allocator, 
       \\ [foo]
       \\ bar="foobar"
       \\
